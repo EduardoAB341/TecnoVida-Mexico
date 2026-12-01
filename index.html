@@ -1,28 +1,37 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="TecnoVida México: tecnología e inteligencia artificial para mejorar la vida y contribuir a la sociedad.">
+    <meta name="description" content="TecnoVida México: tecnología e inteligencia artificial para mejorar la vida, impulsar buenos hábitos y contribuir a la sociedad.">
+    <meta name="theme-color" content="#071426">
     <title>TecnoVida México | Tecnología con propósito</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
 
-    <!-- MENU PRINCIPAL -->
-    <header>
-        <nav class="menu">
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header class="encabezado">
+        <nav class="navegacion contenedor">
             <a href="#inicio" class="logo">
-                <span>◈</span> TecnoVida México
+                <span class="logo-icono">✦</span>
+                TecnoVida<span>México</span>
             </a>
 
-            <ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="menu" id="menu">
                 <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#habitos">Buenos hábitos</a></li>
-                <li><a href="#sociedad">Sociedad</a></li>
-                <li><a href="#recursos">Recursos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#tecnologia">Tecnología</a></li>
+                <li><a href="#aplicaciones">Aplicaciones</a></li>
+                <li><a href="#impacto">Impacto social</a></li>
+                <li><a href="#seguridad">Seguridad</a></li>
+                <li><a href="#juego">Juega</a></li>
+                <li><a href="#participa" class="menu-destacado">Participa</a></li>
             </ul>
         </nav>
     </header>
@@ -30,299 +39,893 @@
     <main>
 
         <!-- PORTADA -->
-        <section id="inicio" class="portada">
+        <section class="portada" id="inicio">
+            <div class="portada-fondo"></div>
 
-            <div class="portada-texto">
-                <span class="etiqueta">TECNOLOGÍA CON PROPÓSITO</span>
+            <div class="contenedor portada-contenido">
+                <div class="portada-texto">
+                    <span class="etiqueta">
+                        <span class="punto-luz"></span>
+                        TECNOLOGÍA CON PROPÓSITO
+                    </span>
 
-                <h1>La tecnología puede ayudarnos a construir un mundo mejor.</h1>
+                    <h1>
+                        Un futuro mejor
+                        comienza con la
+                        <span>tecnología.</span>
+                    </h1>
 
-                <p>
-                    Descubre cómo aprovechar la inteligencia artificial
-                    y las herramientas digitales para aprender,
-                    desarrollar buenos hábitos y contribuir
-                    positivamente a la sociedad mexicana.
-                </p>
+                    <p>
+                        Descubre cómo la tecnología y la inteligencia artificial
+                        pueden transformar nuestra vida, resolver problemas
+                        y construir una sociedad con más oportunidades.
+                    </p>
 
-                <a href="#habitos" class="boton">EXPLORAR CONTENIDO →</a>
+                    <div class="portada-botones">
+                        <a href="#tecnologia" class="boton boton-principal">
+                            Explorar tecnología <span>→</span>
+                        </a>
+                        <a href="#juego" class="boton boton-secundario">
+                            Ponerme a prueba
+                        </a>
+                    </div>
+
+                    <div class="portada-datos">
+                        <div>
+                            <strong>IA</strong>
+                            <span>Innovación</span>
+                        </div>
+                        <div>
+                            <strong>+</strong>
+                            <span>Conocimiento</span>
+                        </div>
+                        <div>
+                            <strong>MX</strong>
+                            <span>Impacto social</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portada-visual">
+                    <div class="visual-brillo"></div>
+                    <img src="tecnologia.svg"
+                         alt="Ilustración tecnológica que representa la conexión entre innovación y sociedad"
+                         class="imagen-portada">
+                    <div class="visual-etiqueta etiqueta-superior">
+                        <span>✧</span> Inteligencia artificial
+                    </div>
+                    <div class="visual-etiqueta etiqueta-inferior">
+                        <span>◉</span> Innovación para todos
+                    </div>
+                </div>
             </div>
 
-            <div class="imagen-portada">
-                <img src="tecnologia.svg"
-                     alt="Ilustración abstracta de inteligencia artificial,
-                     circuitos y conexiones digitales">
-            </div>
-
+            <a href="#introduccion" class="indicador-scroll" aria-label="Desplazarse hacia abajo">
+                <span>↓</span>
+            </a>
         </section>
 
-        <!-- INTRODUCCION -->
-        <section class="introduccion">
-            <span class="etiqueta">NUEVA VISIÓN DIGITAL</span>
-            <h2>La tecnología tiene un propósito más grande</h2>
+        <!-- INTRODUCCIÓN -->
+        <section class="introduccion seccion" id="introduccion">
+            <div class="contenedor introduccion-grid">
+                <div>
+                    <span class="subtitulo">NUESTRA VISIÓN</span>
+                    <h2>La tecnología tiene sentido cuando <span>mejora vidas.</span></h2>
+                </div>
 
-            <p>
-                No se trata solamente de utilizar dispositivos o
-                aplicaciones. Se trata de aprovechar la innovación
-                para resolver problemas, adquirir conocimientos,
-                mejorar nuestra calidad de vida y generar
-                oportunidades para los demás.
-            </p>
+                <div class="introduccion-texto">
+                    <p>
+                        La tecnología no se trata únicamente de dispositivos,
+                        aplicaciones o máquinas. También representa nuevas
+                        formas de aprender, comunicarnos, trabajar y resolver
+                        problemas que afectan a nuestras comunidades.
+                    </p>
+                    <p>
+                        En TecnoVida México exploramos cómo utilizar estas
+                        herramientas de manera responsable, creativa y
+                        consciente para generar beneficios reales.
+                    </p>
+                </div>
+            </div>
         </section>
 
-        <!-- SECCION DE HABITOS -->
-        <section id="habitos" class="seccion">
-
-            <span class="etiqueta">01 / DESARROLLO PERSONAL</span>
-            <h2>Tecnología para mejorar nuestros hábitos</h2>
-
-            <p class="descripcion">
-                Las herramientas digitales pueden ayudarnos
-                a administrar mejor nuestro tiempo y desarrollar
-                costumbres positivas.
-            </p>
-
-            <div class="tarjetas">
-
-                <article class="tarjeta">
-                    <div class="icono">◷</div>
-                    <h3>Organización personal</h3>
+        <!-- TECNOLOGÍA -->
+        <section class="seccion" id="tecnologia">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="subtitulo">CONOCE LAS HERRAMIENTAS</span>
+                    <h2>La tecnología que está <span>transformando el mundo</span></h2>
                     <p>
-                        Utilizar calendarios y asistentes digitales
-                        para organizar actividades, establecer metas
-                        y aprovechar mejor nuestro tiempo.
+                        Existen diferentes tecnologías que pueden ayudarnos
+                        a enfrentar desafíos cotidianos y crear nuevas oportunidades.
                     </p>
-                </article>
+                </div>
 
-                <article class="tarjeta">
-                    <div class="icono">▤</div>
-                    <h3>Educación continua</h3>
-                    <p>
-                        Aprovechar cursos gratuitos, plataformas
-                        educativas e inteligencia artificial
-                        para adquirir nuevos conocimientos.
-                    </p>
-                </article>
+                <div class="tarjetas-grid">
 
-                <article class="tarjeta">
-                    <div class="icono">◎</div>
-                    <h3>Bienestar digital</h3>
-                    <p>
-                        Reducir distracciones, controlar el tiempo
-                        frente a las pantallas y dedicar más tiempo
-                        a actividades importantes.
-                    </p>
-                </article>
+                    <button class="tarjeta-volteable" type="button" aria-pressed="false">
+                        <span class="tarjeta-interior">
+                            <span class="tarjeta-frente">
+                                <span class="tarjeta-icono">✧</span>
+                                <span class="tarjeta-numero">01 / IA</span>
+                                <strong>Inteligencia artificial</strong>
+                                <span class="tarjeta-descripcion">
+                                    Máquinas capaces de realizar tareas que requieren inteligencia.
+                                </span>
+                                <span class="tarjeta-indicacion">Clic para descubrir ↻</span>
+                            </span>
+                            <span class="tarjeta-reverso">
+                                <strong>¿Cómo nos ayuda?</strong>
+                                <span>
+                                    Puede analizar información, reconocer patrones,
+                                    apoyar diagnósticos y facilitar el aprendizaje.
+                                </span>
+                                <span class="tarjeta-ejemplo">Ejemplo: asistentes virtuales y sistemas de predicción.</span>
+                                <span class="tarjeta-indicacion">Volver ↻</span>
+                            </span>
+                        </span>
+                    </button>
 
+                    <button class="tarjeta-volteable" type="button" aria-pressed="false">
+                        <span class="tarjeta-interior">
+                            <span class="tarjeta-frente">
+                                <span class="tarjeta-icono">⌘</span>
+                                <span class="tarjeta-numero">02 / ROBÓTICA</span>
+                                <strong>Robótica</strong>
+                                <span class="tarjeta-descripcion">
+                                    Sistemas mecánicos que realizan tareas programadas.
+                                </span>
+                                <span class="tarjeta-indicacion">Clic para descubrir ↻</span>
+                            </span>
+                            <span class="tarjeta-reverso">
+                                <strong>¿Cómo nos ayuda?</strong>
+                                <span>
+                                    Automatiza procesos, apoya operaciones de precisión
+                                    y permite realizar trabajos peligrosos.
+                                </span>
+                                <span class="tarjeta-ejemplo">Ejemplo: robots industriales y de asistencia.</span>
+                                <span class="tarjeta-indicacion">Volver ↻</span>
+                            </span>
+                        </span>
+                    </button>
+
+                    <button class="tarjeta-volteable" type="button" aria-pressed="false">
+                        <span class="tarjeta-interior">
+                            <span class="tarjeta-frente">
+                                <span class="tarjeta-icono">⌁</span>
+                                <span class="tarjeta-numero">03 / INTERNET</span>
+                                <strong>Internet de las cosas</strong>
+                                <span class="tarjeta-descripcion">
+                                    Objetos conectados que intercambian información.
+                                </span>
+                                <span class="tarjeta-indicacion">Clic para descubrir ↻</span>
+                            </span>
+                            <span class="tarjeta-reverso">
+                                <strong>¿Cómo nos ayuda?</strong>
+                                <span>
+                                    Permite monitorear dispositivos, controlar recursos
+                                    y automatizar actividades.
+                                </span>
+                                <span class="tarjeta-ejemplo">Ejemplo: sensores de riego y hogares inteligentes.</span>
+                                <span class="tarjeta-indicacion">Volver ↻</span>
+                            </span>
+                        </span>
+                    </button>
+
+                    <button class="tarjeta-volteable" type="button" aria-pressed="false">
+                        <span class="tarjeta-interior">
+                            <span class="tarjeta-frente">
+                                <span class="tarjeta-icono">▤</span>
+                                <span class="tarjeta-numero">04 / DATOS</span>
+                                <strong>Análisis de datos</strong>
+                                <span class="tarjeta-descripcion">
+                                    Información que permite comprender situaciones.
+                                </span>
+                                <span class="tarjeta-indicacion">Clic para descubrir ↻</span>
+                            </span>
+                            <span class="tarjeta-reverso">
+                                <strong>¿Cómo nos ayuda?</strong>
+                                <span>
+                                    Ayuda a identificar tendencias, evaluar resultados
+                                    y tomar decisiones mejor fundamentadas.
+                                </span>
+                                <span class="tarjeta-ejemplo">Ejemplo: análisis de consumo de agua y energía.</span>
+                                <span class="tarjeta-indicacion">Volver ↻</span>
+                            </span>
+                        </span>
+                    </button>
+
+                </div>
+                <p class="nota-centro">Selecciona cualquier tarjeta para conocer más.</p>
             </div>
-
-            <div class="recomendacion">
-                <h3>5 formas de utilizar mejor la tecnología</h3>
-
-                <ul>
-                    <li>Establecer horarios para utilizar dispositivos.</li>
-                    <li>Utilizar la inteligencia artificial para aprender.</li>
-                    <li>Verificar la información antes de compartirla.</li>
-                    <li>Desarrollar nuevas habilidades mediante cursos digitales.</li>
-                    <li>Dedicar tiempo a la familia y a las actividades personales.</li>
-                </ul>
-            </div>
-
         </section>
 
-        <!-- SECCION SOCIAL -->
-        <section id="sociedad" class="seccion seccion-oscura">
-
-            <span class="etiqueta">02 / IMPACTO SOCIAL</span>
-            <h2>Inteligencia artificial para contribuir a la sociedad</h2>
-
-            <p class="descripcion">
-                En México, la tecnología puede convertirse en una
-                herramienta para impulsar la educación, apoyar
-                a los negocios y proteger el medio ambiente.
-            </p>
-
-            <div class="tarjetas">
-
-                <article class="tarjeta tarjeta-oscura">
-                    <div class="icono">⌘</div>
-                    <h3>Educación para todos</h3>
+        <!-- APLICACIONES -->
+        <section class="seccion seccion-alterna" id="aplicaciones">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="subtitulo">DE LA IDEA A LA REALIDAD</span>
+                    <h2>La innovación también <span>resuelve problemas reales</span></h2>
                     <p>
-                        Crear materiales educativos, explicar temas
-                        difíciles y facilitar el aprendizaje
-                        de estudiantes.
+                        Estas son algunas aplicaciones que muestran cómo
+                        la tecnología puede tener un impacto positivo.
                     </p>
-                </article>
+                </div>
 
-                <article class="tarjeta tarjeta-oscura">
-                    <div class="icono">▦</div>
-                    <h3>Apoyo a negocios</h3>
-                    <p>
-                        Ayudar a pequeños negocios a organizarse,
-                        crear publicidad y mejorar sus servicios
-                        mediante herramientas digitales.
-                    </p>
-                </article>
+                <div class="casos-grid">
 
-                <article class="tarjeta tarjeta-oscura">
-                    <div class="icono">♻</div>
-                    <h3>Cuidado ambiental</h3>
-                    <p>
-                        Promover el ahorro de energía, reducir
-                        desperdicios y compartir información
-                        sobre el cuidado del planeta.
-                    </p>
-                </article>
+                    <article class="caso-card">
+                        <div class="caso-icono">🌊</div>
+                        <span class="caso-categoria">MEDIO AMBIENTE · PREVENCIÓN</span>
+                        <h3>Google Flood Hub</h3>
+                        <p>
+                            Plataforma que utiliza inteligencia artificial y
+                            modelos hidrológicos para ofrecer pronósticos de
+                            inundaciones y ayudar a las comunidades a prepararse.
+                        </p>
+                        <div class="caso-etiquetas">
+                            <span>IA</span><span>Predicción</span><span>Prevención</span>
+                        </div>
+                        <a href="https://sites.research.google/gr/floodforecasting/"
+                           target="_blank" rel="noopener noreferrer" class="enlace-caso">
+                            Conocer el proyecto →
+                        </a>
+                    </article>
 
+                    <article class="caso-card">
+                        <div class="caso-icono">🌱</div>
+                        <span class="caso-categoria">AGRICULTURA · INNOVACIÓN</span>
+                        <h3>Tumaini</h3>
+                        <p>
+                            Aplicación que utiliza reconocimiento de imágenes
+                            para ayudar a identificar enfermedades y plagas
+                            en cultivos de banano, apoyando a productores agrícolas.
+                        </p>
+                        <div class="caso-etiquetas">
+                            <span>IA</span><span>Agricultura</span><span>Imágenes</span>
+                        </div>
+                        <a href="https://alliancebioversityciat.org/es/herramientas-innovaciones/tumaini-app-aplicacion-movil-gestion-salud-banano-frijol"
+                           target="_blank" rel="noopener noreferrer" class="enlace-caso">
+                            Conocer el proyecto →
+                        </a>
+                    </article>
+
+                    <article class="caso-card">
+                        <div class="caso-icono">📚</div>
+                        <span class="caso-categoria">EDUCACIÓN · APRENDIZAJE</span>
+                        <h3>Khan Academy</h3>
+                        <p>
+                            Plataforma educativa que ofrece materiales y
+                            ejercicios para aprender distintas materias.
+                            Facilita el acceso a contenidos educativos.
+                        </p>
+                        <div class="caso-etiquetas">
+                            <span>Educación</span><span>Aprendizaje</span>
+                        </div>
+                        <a href="https://es.khanacademy.org/"
+                           target="_blank" rel="noopener noreferrer" class="enlace-caso">
+                            Explorar plataforma →
+                        </a>
+                    </article>
+
+                    <article class="caso-card">
+                        <div class="caso-icono">🏥</div>
+                        <span class="caso-categoria">SALUD · INVESTIGACIÓN</span>
+                        <h3>Inteligencia artificial en salud</h3>
+                        <p>
+                            Los sistemas de análisis de imágenes pueden
+                            apoyar a profesionales de la salud en la
+                            identificación de patrones y hallazgos médicos.
+                        </p>
+                        <div class="caso-etiquetas">
+                            <span>IA</span><span>Investigación</span>
+                        </div>
+                        <span class="caso-aclaracion">
+                            La tecnología complementa, no sustituye,
+                            el criterio del personal médico.
+                        </span>
+                    </article>
+
+                </div>
             </div>
-
-            <div class="reflexion">
-                <span>✦</span>
-                <p>
-                    El verdadero progreso tecnológico ocurre cuando
-                    sus beneficios llegan a las personas y ayudan
-                    a construir una sociedad mejor.
-                </p>
-            </div>
-
         </section>
 
-        <!-- TABLA -->
-        <section class="seccion">
+        <!-- IMPACTO SOCIAL -->
+        <section class="seccion" id="impacto">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="subtitulo">TECNOLOGÍA PARA LAS PERSONAS</span>
+                    <h2>Un impacto positivo en <span>nuestra sociedad</span></h2>
+                    <p>
+                        La innovación puede contribuir al desarrollo de
+                        diferentes sectores cuando se utiliza con responsabilidad.
+                    </p>
+                </div>
 
-            <span class="etiqueta">03 / APLICACIONES PRÁCTICAS</span>
-            <h2>¿Cómo puede ayudarnos la tecnología?</h2>
+                <div class="impacto-grid">
+                    <article class="impacto-item">
+                        <span class="impacto-icono">🎓</span>
+                        <h3>Educación</h3>
+                        <p>Facilita el acceso al conocimiento, los cursos digitales y nuevas formas de aprender.</p>
+                    </article>
 
-            <p class="descripcion">
-                Algunos ejemplos de herramientas digitales
-                y sus posibles beneficios.
-            </p>
+                    <article class="impacto-item">
+                        <span class="impacto-icono">🌾</span>
+                        <h3>Agricultura</h3>
+                        <p>Ayuda a monitorear cultivos, detectar problemas y aprovechar mejor los recursos.</p>
+                    </article>
 
-            <div class="tabla-contenedor">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Herramienta</th>
-                            <th>Aplicación</th>
-                            <th>Beneficio</th>
-                        </tr>
-                    </thead>
+                    <article class="impacto-item">
+                        <span class="impacto-icono">⚕</span>
+                        <h3>Salud</h3>
+                        <p>Apoya la investigación, el análisis de información y la atención médica.</p>
+                    </article>
 
-                    <tbody>
-                        <tr>
-                            <td>Inteligencia artificial</td>
-                            <td>Apoyo educativo</td>
-                            <td>Facilita el aprendizaje</td>
-                        </tr>
+                    <article class="impacto-item">
+                        <span class="impacto-icono">♻</span>
+                        <h3>Medio ambiente</h3>
+                        <p>Contribuye al monitoreo ambiental, la prevención de riesgos y el uso eficiente de energía.</p>
+                    </article>
 
-                        <tr>
-                            <td>Calendarios digitales</td>
-                            <td>Organización</td>
-                            <td>Mejor uso del tiempo</td>
-                        </tr>
+                    <article class="impacto-item">
+                        <span class="impacto-icono">🏙</span>
+                        <h3>Ciudades</h3>
+                        <p>Permite desarrollar sistemas inteligentes de movilidad, iluminación y servicios.</p>
+                    </article>
 
-                        <tr>
-                            <td>Plataformas educativas</td>
-                            <td>Capacitación</td>
-                            <td>Nuevas oportunidades</td>
-                        </tr>
-
-                        <tr>
-                            <td>Herramientas digitales</td>
-                            <td>Conciencia ambiental</td>
-                            <td>Promueve el cuidado del entorno</td>
-                        </tr>
-                    </tbody>
-                </table>
+                    <article class="impacto-item">
+                        <span class="impacto-icono">💼</span>
+                        <h3>Economía</h3>
+                        <p>Abre oportunidades para emprender, automatizar procesos y mejorar negocios.</p>
+                    </article>
+                </div>
             </div>
+        </section>
 
+        <!-- HÁBITOS DIGITALES -->
+        <section class="seccion seccion-oscura" id="habitos">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="subtitulo">PEQUEÑAS ACCIONES, GRANDES CAMBIOS</span>
+                    <h2>Construye <span>buenos hábitos digitales</span></h2>
+                    <p>
+                        La tecnología también requiere equilibrio.
+                        Aprender a utilizarla conscientemente mejora nuestra experiencia.
+                    </p>
+                </div>
+
+                <div class="habitos-grid">
+                    <article class="habito-card">
+                        <span>⏱</span>
+                        <h3>Administra tu tiempo</h3>
+                        <p>Establece horarios para estudiar, trabajar, descansar y utilizar dispositivos.</p>
+                    </article>
+
+                    <article class="habito-card">
+                        <span>🔎</span>
+                        <h3>Verifica la información</h3>
+                        <p>Consulta varias fuentes y evita compartir noticias sin comprobarlas.</p>
+                    </article>
+
+                    <article class="habito-card">
+                        <span>🔐</span>
+                        <h3>Protege tus datos</h3>
+                        <p>Utiliza contraseñas seguras y activa la verificación en dos pasos.</p>
+                    </article>
+
+                    <article class="habito-card">
+                        <span>🧠</span>
+                        <h3>Aprende constantemente</h3>
+                        <p>Explora herramientas nuevas y desarrolla habilidades digitales.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEGURIDAD DIGITAL -->
+        <section class="seccion" id="seguridad">
+            <div class="contenedor seguridad-grid">
+                <div class="seguridad-intro">
+                    <span class="subtitulo">PROTEGE TU VIDA DIGITAL</span>
+                    <h2>La innovación también necesita <span>seguridad.</span></h2>
+                    <p>
+                        Utilizar herramientas digitales implica cuidar
+                        nuestra información y tomar decisiones responsables.
+                    </p>
+                    <a href="https://www.gob.mx/" target="_blank" rel="noopener noreferrer" class="boton boton-principal">
+                        Explorar recursos oficiales →
+                    </a>
+                </div>
+
+                <div class="seguridad-lista">
+                    <article>
+                        <span>01</span>
+                        <div>
+                            <h3>Contraseñas únicas</h3>
+                            <p>No reutilices la misma contraseña en todas tus cuentas.</p>
+                        </div>
+                    </article>
+
+                    <article>
+                        <span>02</span>
+                        <div>
+                            <h3>Desconfía de enlaces sospechosos</h3>
+                            <p>Comprueba el remitente antes de abrir enlaces o archivos.</p>
+                        </div>
+                    </article>
+
+                    <article>
+                        <span>03</span>
+                        <div>
+                            <h3>Cuida tu privacidad</h3>
+                            <p>Evita publicar datos personales o información confidencial.</p>
+                        </div>
+                    </article>
+
+                    <article>
+                        <span>04</span>
+                        <div>
+                            <h3>Utiliza la IA responsablemente</h3>
+                            <p>Verifica sus respuestas y no compartas información sensible.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- JUEGO -->
+        <section class="seccion seccion-juego" id="juego">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="subtitulo">PON A PRUEBA TUS CONOCIMIENTOS</span>
+                    <h2>¿Qué tanto sabes de <span>tecnología?</span></h2>
+                    <p>
+                        Responde las preguntas y descubre cuánto has aprendido.
+                    </p>
+                </div>
+
+                <div class="juego-contenedor">
+                    <div class="juego-cabecera">
+                        <div>
+                            <span class="juego-etiqueta">RETO TECNOLÓGICO</span>
+                            <h3>Desafío TecnoVida</h3>
+                        </div>
+                        <div class="juego-puntos">
+                            <span>PUNTOS</span>
+                            <strong id="puntuacion">0</strong>
+                        </div>
+                    </div>
+
+                    <div class="progreso-fondo">
+                        <div class="progreso-barra" id="progresoBarra"></div>
+                    </div>
+
+                    <div id="zonaJuego">
+                        <div class="juego-info">
+                            <span id="numeroPregunta">Pregunta 1 de 6</span>
+                            <span>Selecciona una respuesta</span>
+                        </div>
+
+                        <h3 class="pregunta" id="pregunta">
+                            ¿Qué es la inteligencia artificial?
+                        </h3>
+
+                        <div class="opciones" id="opciones">
+                            <button class="opcion" type="button">Una aplicación de mensajería</button>
+                            <button class="opcion" type="button">Una tecnología que permite realizar tareas inteligentes</button>
+                            <button class="opcion" type="button">Un tipo de computadora</button>
+                            <button class="opcion" type="button">Una red social</button>
+                        </div>
+
+                        <div class="juego-pie">
+                            <p id="mensajeRespuesta" aria-live="polite">¡Tú puedes!</p>
+                            <button class="boton boton-principal" id="siguientePregunta" type="button" disabled>
+                                Siguiente →
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="resultadoJuego" class="resultado-juego" hidden>
+                        <div class="resultado-icono">✦</div>
+                        <span class="subtitulo">RETO COMPLETADO</span>
+                        <h3>¡Buen trabajo!</h3>
+                        <p id="textoResultado"></p>
+                        <div class="resultado-calificacion" id="calificacionFinal"></div>
+                        <button class="boton boton-principal" id="reiniciarJuego" type="button">
+                            Volver a jugar ↻
+                        </button>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- RECURSOS -->
-        <section id="recursos" class="seccion recursos">
+        <section class="seccion seccion-alterna" id="recursos">
+            <div class="contenedor">
+                <div class="encabezado-seccion">
+                    <span class="subtitulo">SIGUE EXPLORANDO</span>
+                    <h2>Herramientas para <span>aprender y crecer</span></h2>
+                    <p>
+                        Consulta plataformas y recursos para continuar
+                        desarrollando tus conocimientos.
+                    </p>
+                </div>
 
-            <span class="etiqueta">04 / APRENDE Y DESCUBRE</span>
-            <h2>Recursos tecnológicos</h2>
+                <div class="recursos-grid">
+                    <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" class="recurso-card">
+                        <span>✧</span>
+                        <h3>ChatGPT</h3>
+                        <p>Asistente de inteligencia artificial para explorar ideas y aprender.</p>
+                        <strong>Visitar sitio ↗</strong>
+                    </a>
 
-            <p class="descripcion">
-                Explora algunas plataformas que permiten
-                aprender y aprovechar la tecnología.
-            </p>
+                    <a href="https://es.khanacademy.org/" target="_blank" rel="noopener noreferrer" class="recurso-card">
+                        <span>▤</span>
+                        <h3>Khan Academy</h3>
+                        <p>Material educativo y ejercicios para aprender diferentes materias.</p>
+                        <strong>Visitar sitio ↗</strong>
+                    </a>
 
-            <div class="recurso">
-                <span class="icono">✧</span>
-                <div>
-                    <h3>ChatGPT</h3>
-                    <p>Asistente de inteligencia artificial para aprender, organizar ideas y resolver dudas.</p>
-                    <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Visitar plataforma ↗</a>
+                    <a href="https://www.gob.mx/" target="_blank" rel="noopener noreferrer" class="recurso-card">
+                        <span>⌂</span>
+                        <h3>Gobierno de México</h3>
+                        <p>Información y servicios públicos disponibles en línea.</p>
+                        <strong>Visitar sitio ↗</strong>
+                    </a>
+
+                    <a href="https://alliancebioversityciat.org/" target="_blank" rel="noopener noreferrer" class="recurso-card">
+                        <span>🌿</span>
+                        <h3>Alliance Bioversity-CIAT</h3>
+                        <p>Investigación e innovaciones relacionadas con agricultura y biodiversidad.</p>
+                        <strong>Visitar sitio ↗</strong>
+                    </a>
                 </div>
             </div>
-
-            <div class="recurso">
-                <span class="icono">▤</span>
-                <div>
-                    <h3>Khan Academy</h3>
-                    <p>Plataforma educativa con recursos para aprender distintas materias.</p>
-                    <a href="https://es.khanacademy.org/" target="_blank" rel="noopener noreferrer">Visitar plataforma ↗</a>
-                </div>
-            </div>
-
-            <div class="recurso">
-                <span class="icono">⌂</span>
-                <div>
-                    <h3>Gobierno de México</h3>
-                    <p>Portal de información, trámites y servicios públicos en México.</p>
-                    <a href="https://www.gob.mx/" target="_blank" rel="noopener noreferrer">Visitar portal ↗</a>
-                </div>
-            </div>
-
         </section>
 
-        <!-- CONTACTO -->
-        <section id="contacto" class="seccion seccion-contacto">
+        <!-- FORMULARIO -->
+        <section class="seccion seccion-contacto" id="participa">
+            <div class="contenedor contacto-grid">
+                <div class="contacto-texto">
+                    <span class="subtitulo">TU IDEA TAMBIÉN PUEDE TRANSFORMAR</span>
+                    <h2>¿Qué problema resolverías con <span>tecnología?</span></h2>
+                    <p>
+                        Comparte una propuesta, una aplicación o una idea
+                        que pueda contribuir a mejorar tu comunidad.
+                    </p>
+                    <div class="contacto-frase">
+                        <span>✦</span>
+                        La innovación comienza con una pregunta.
+                    </div>
+                </div>
 
-            <span class="etiqueta">05 / PARTICIPA</span>
-            <h2>Comparte tu propuesta</h2>
+                <form id="formularioPropuesta" class="formulario">
+                    <h3>Comparte tu propuesta</h3>
+                    <p>Completa los siguientes campos.</p>
 
-            <p class="descripcion">
-                ¿Cómo utilizarías la tecnología para mejorar
-                tu comunidad? Comparte una idea.
-            </p>
+                    <label for="nombre">Tu nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Nombre (opcional)">
 
-            <form action="#" method="get">
+                    <label for="area">Área de aplicación</label>
+                    <select id="area" name="area" required>
+                        <option value="">Selecciona un área</option>
+                        <option>Educación</option>
+                        <option>Salud</option>
+                        <option>Agricultura</option>
+                        <option>Medio ambiente</option>
+                        <option>Seguridad</option>
+                        <option>Economía y negocios</option>
+                        <option>Otra</option>
+                    </select>
 
-                <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre" name="nombre"
-                       placeholder="Escribe tu nombre" required>
+                    <label for="titulo">Nombre de tu idea</label>
+                    <input type="text" id="titulo" name="titulo" placeholder="Ej. Aplicación para ahorrar agua" required>
 
-                <label for="correo">Correo electrónico:</label>
-                <input type="email" id="correo" name="correo"
-                       placeholder="correo@ejemplo.com" required>
+                    <label for="descripcion">Describe tu propuesta</label>
+                    <textarea id="descripcion" name="descripcion" rows="5"
+                        placeholder="¿Qué problema resolvería y cómo funcionaría?" required></textarea>
 
-                <label for="mensaje">Tu propuesta:</label>
-                <textarea id="mensaje" name="mensaje"
-                          placeholder="Escribe tu idea..."
-                          required></textarea>
+                    <button type="submit" class="boton boton-principal boton-enviar">
+                        Enviar propuesta →
+                    </button>
 
-                <button type="submit">ENVIAR PROPUESTA →</button>
-
-            </form>
-
-            <p class="nota">
-                Formulario demostrativo para fines académicos.
-            </p>
-
+                    <p class="nota-formulario">
+                        Formulario demostrativo: la información no se envía
+                        ni se almacena en un servidor.
+                    </p>
+                    <p id="mensajeFormulario" class="mensaje-formulario" aria-live="polite"></p>
+                </form>
+            </div>
         </section>
 
     </main>
 
-    <!-- PIE DE PAGINA -->
-    <footer>
-        <a href="#inicio" class="logo">◈ TecnoVida México</a>
-        <p>Tecnología con propósito, un futuro mejor.</p>
-        <p class="copyright">
-            Proyecto académico de Herramientas de Diseño Web | 2026
-        </p>
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="contenedor footer-contenido">
+            <div class="footer-marca">
+                <a href="#inicio" class="logo">
+                    <span class="logo-icono">✦</span>
+                    TecnoVida<span>México</span>
+                </a>
+                <p>Tecnología con propósito, un futuro mejor.</p>
+            </div>
+
+            <div class="footer-enlaces">
+                <h3>Explora</h3>
+                <a href="#tecnologia">Tecnología</a>
+                <a href="#aplicaciones">Aplicaciones</a>
+                <a href="#seguridad">Seguridad digital</a>
+                <a href="#juego">Reto tecnológico</a>
+            </div>
+
+            <div class="footer-enlaces">
+                <h3>Proyecto</h3>
+                <a href="#introduccion">Nuestra visión</a>
+                <a href="#impacto">Impacto social</a>
+                <a href="#recursos">Recursos</a>
+                <a href="#participa">Participa</a>
+            </div>
+        </div>
+
+        <div class="contenedor footer-final">
+            <p>© 2026 TecnoVida México. Proyecto académico.</p>
+            <p>Tecnología con propósito, un futuro mejor.</p>
+        </div>
     </footer>
+
+    <!-- FUNCIONES INTERACTIVAS -->
+    <script>
+        // MENÚ PARA CELULARES
+        const menuToggle = document.getElementById("menuToggle");
+        const menu = document.getElementById("menu");
+
+        menuToggle.addEventListener("click", () => {
+            const abierto = menu.classList.toggle("menu-abierto");
+            menuToggle.setAttribute("aria-expanded", abierto);
+            menuToggle.textContent = abierto ? "✕" : "☰";
+        });
+
+        document.querySelectorAll(".menu a").forEach(enlace => {
+            enlace.addEventListener("click", () => {
+                menu.classList.remove("menu-abierto");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.textContent = "☰";
+            });
+        });
+
+        // TARJETAS QUE GIRAN AL HACER CLIC
+        document.querySelectorAll(".tarjeta-volteable").forEach(tarjeta => {
+            tarjeta.addEventListener("click", () => {
+                const girada = tarjeta.classList.toggle("girada");
+                tarjeta.setAttribute("aria-pressed", girada);
+            });
+        });
+
+        // JUEGO DE CONOCIMIENTOS
+        const preguntas = [
+            {
+                pregunta: "¿Qué es la inteligencia artificial?",
+                opciones: [
+                    "Una aplicación de mensajería",
+                    "Una tecnología que permite realizar tareas inteligentes",
+                    "Un tipo de computadora",
+                    "Una red social"
+                ],
+                correcta: 1,
+                explicacion: "La IA permite que los sistemas realicen tareas como analizar información y reconocer patrones."
+            },
+            {
+                pregunta: "¿Para qué sirve Google Flood Hub?",
+                opciones: [
+                    "Para editar fotografías",
+                    "Para crear videojuegos",
+                    "Para ofrecer pronósticos de inundaciones",
+                    "Para enviar mensajes"
+                ],
+                correcta: 2,
+                explicacion: "Flood Hub utiliza modelos y tecnología para ayudar a anticipar inundaciones."
+            },
+            {
+                pregunta: "¿Qué beneficio puede aportar la tecnología a la agricultura?",
+                opciones: [
+                    "Identificar posibles plagas y enfermedades",
+                    "Eliminar la necesidad de cultivar",
+                    "Evitar cualquier cambio climático",
+                    "Sustituir todos los alimentos"
+                ],
+                correcta: 0,
+                explicacion: "Herramientas como Tumaini pueden ayudar a identificar problemas en cultivos."
+            },
+            {
+                pregunta: "¿Cuál es una buena práctica de seguridad digital?",
+                opciones: [
+                    "Compartir contraseñas",
+                    "Abrir cualquier enlace",
+                    "Utilizar la misma contraseña siempre",
+                    "Activar la verificación en dos pasos"
+                ],
+                correcta: 3,
+                explicacion: "La verificación en dos pasos añade una capa adicional de protección."
+            },
+            {
+                pregunta: "¿Cómo puede ayudar la tecnología en la educación?",
+                opciones: [
+                    "Impidiendo el acceso a información",
+                    "Facilitando cursos y recursos de aprendizaje",
+                    "Eliminando la necesidad de estudiar",
+                    "Evitando hacer preguntas"
+                ],
+                correcta: 1,
+                explicacion: "Las plataformas digitales amplían el acceso a materiales educativos."
+            },
+            {
+                pregunta: "¿Qué significa utilizar la tecnología responsablemente?",
+                opciones: [
+                    "Creer todo lo que aparece en internet",
+                    "Compartir datos personales",
+                    "Verificar información y cuidar la privacidad",
+                    "Utilizar dispositivos sin límites"
+                ],
+                correcta: 2,
+                explicacion: "El uso responsable incluye verificar información, proteger datos y mantener el equilibrio."
+            }
+        ];
+
+        let preguntaActual = 0;
+        let puntos = 0;
+        let respondida = false;
+
+        const preguntaElemento = document.getElementById("pregunta");
+        const opcionesElemento = document.getElementById("opciones");
+        const numeroPregunta = document.getElementById("numeroPregunta");
+        const puntuacionElemento = document.getElementById("puntuacion");
+        const mensajeRespuesta = document.getElementById("mensajeRespuesta");
+        const siguienteBoton = document.getElementById("siguientePregunta");
+        const progresoBarra = document.getElementById("progresoBarra");
+        const zonaJuego = document.getElementById("zonaJuego");
+        const resultadoJuego = document.getElementById("resultadoJuego");
+
+        function mostrarPregunta() {
+            respondida = false;
+            const pregunta = preguntas[preguntaActual];
+
+            preguntaElemento.textContent = pregunta.pregunta;
+            numeroPregunta.textContent =
+                `Pregunta ${preguntaActual + 1} de ${preguntas.length}`;
+
+            opcionesElemento.innerHTML = "";
+            mensajeRespuesta.textContent = "Selecciona tu respuesta.";
+            siguienteBoton.disabled = true;
+            siguienteBoton.textContent =
+                preguntaActual === preguntas.length - 1
+                    ? "Ver resultado →"
+                    : "Siguiente →";
+
+            progresoBarra.style.width =
+                `${(preguntaActual / preguntas.length) * 100}%`;
+
+            pregunta.opciones.forEach((opcion, indice) => {
+                const boton = document.createElement("button");
+                boton.type = "button";
+                boton.className = "opcion";
+                boton.textContent = opcion;
+                boton.addEventListener("click", () => seleccionarRespuesta(indice));
+                opcionesElemento.appendChild(boton);
+            });
+        }
+
+        function seleccionarRespuesta(indice) {
+            if (respondida) return;
+
+            respondida = true;
+            const pregunta = preguntas[preguntaActual];
+            const botones = opcionesElemento.querySelectorAll(".opcion");
+
+            botones.forEach(boton => boton.disabled = true);
+
+            if (indice === pregunta.correcta) {
+                puntos++;
+                puntuacionElemento.textContent = puntos;
+                botones[indice].classList.add("correcta");
+                mensajeRespuesta.textContent = "¡Correcto! " + pregunta.explicacion;
+            } else {
+                botones[indice].classList.add("incorrecta");
+                botones[pregunta.correcta].classList.add("correcta");
+                mensajeRespuesta.textContent = "No exactamente. " + pregunta.explicacion;
+            }
+
+            siguienteBoton.disabled = false;
+            progresoBarra.style.width =
+                `${((preguntaActual + 1) / preguntas.length) * 100}%`;
+        }
+
+        siguienteBoton.addEventListener("click", () => {
+            if (!respondida) return;
+
+            preguntaActual++;
+
+            if (preguntaActual < preguntas.length) {
+                mostrarPregunta();
+            } else {
+                terminarJuego();
+            }
+        });
+
+        function terminarJuego() {
+            zonaJuego.hidden = true;
+            resultadoJuego.hidden = false;
+
+            document.getElementById("textoResultado").textContent =
+                `Obtuviste ${puntos} de ${preguntas.length} respuestas correctas.`;
+
+            const porcentaje = Math.round((puntos / preguntas.length) * 100);
+            let mensaje = "";
+
+            if (porcentaje === 100) {
+                mensaje = "¡Excelente! Dominas el reto tecnológico.";
+            } else if (porcentaje >= 66) {
+                mensaje = "¡Muy bien! Tienes buenos conocimientos.";
+            } else if (porcentaje >= 33) {
+                mensaje = "¡Buen intento! Sigue aprendiendo.";
+            } else {
+                mensaje = "¡No te rindas! Explora la página y vuelve a intentarlo.";
+            }
+
+            document.getElementById("calificacionFinal").textContent =
+                `${porcentaje}% · ${mensaje}`;
+        }
+
+        document.getElementById("reiniciarJuego").addEventListener("click", () => {
+            preguntaActual = 0;
+            puntos = 0;
+            respondida = false;
+            puntuacionElemento.textContent = "0";
+            zonaJuego.hidden = false;
+            resultadoJuego.hidden = true;
+            mostrarPregunta();
+        });
+
+        mostrarPregunta();
+
+        // FORMULARIO DEMOSTRATIVO
+        const formulario = document.getElementById("formularioPropuesta");
+
+        formulario.addEventListener("submit", (evento) => {
+            evento.preventDefault();
+
+            const nombre = document.getElementById("nombre").value.trim();
+            const titulo = document.getElementById("titulo").value.trim();
+
+            const saludo = nombre ? `¡Gracias, ${nombre}!` : "¡Gracias por participar!";
+
+            document.getElementById("mensajeFormulario").textContent =
+                `${saludo} Tu propuesta "${titulo}" fue registrada como demostración en esta página.`;
+
+            formulario.reset();
+        });
+
+        // ANIMACIÓN SUAVE AL APARECER LAS SECCIONES
+        const elementosAnimados = document.querySelectorAll(
+            ".caso-card, .impacto-item, .habito-card, .recurso-card, .tarjeta-volteable"
+        );
+
+        if ("IntersectionObserver" in window) {
+            const observador = new IntersectionObserver((entradas, observer) => {
+                entradas.forEach(entrada => {
+                    if (entrada.isIntersecting) {
+                        entrada.target.classList.add("visible");
+                        observer.unobserve(entrada.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            elementosAnimados.forEach(elemento => {
+                elemento.classList.add("aparecer");
+                observador.observe(elemento);
+            });
+        }
+    </script>
 
 </body>
 </html>
